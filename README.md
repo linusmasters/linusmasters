@@ -27,7 +27,7 @@
 - 📖  Writing *Path to Staff* — notes on the journey from support to staff/architect
 - ✍️  Publishing **42 Talks** — newsletter on engineering, architecture and tech leadership
 - 🤖  Exploring autonomous agents and FinOps tooling
-- 🌍  Open to international remote collaboration
+- 🌍  Open to change people's lives
 
 ### Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-linusmaters-0A66C2?logo=linkedin)](https://www.linkedin.com/in/linusmaters)
